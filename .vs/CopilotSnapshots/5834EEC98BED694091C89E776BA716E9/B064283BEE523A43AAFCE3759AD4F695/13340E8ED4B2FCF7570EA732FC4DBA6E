@@ -1,0 +1,308 @@
+﻿using System;
+using System.Collections.Generic;
+using System.Data.SqlClient;
+
+namespace Inventory_system
+{
+    public class InventoryDbContext
+    {
+        private readonly string _connectionString;
+
+        public InventoryDbContext(string connectionString)
+        {
+            _connectionString = connectionString;
+        }
+
+        private SqlConnection GetConnection()
+        {
+            return new SqlConnection(_connectionString);
+        }
+
+        public List<Product> GetAllProducts()
+        {
+            var products = new List<Product>();
+
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = @"
+                    SELECT p.*, s.SupplierName 
+                    FROM Products p 
+                    LEFT JOIN Suppliers s ON p.SupplierID = s.SupplierID 
+                    WHERE p.IsActive = 1
+                    ORDER BY p.Name";
+
+                using (var command = new SqlCommand(query, connection))
+                using (var reader = command.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        products.Add(new Product
+                        {
+                            ProductID = (int)reader["ProductID"],
+                            Name = reader["Name"].ToString(),
+                            Description = reader["Description"]?.ToString(),
+                            Quantity = (int)reader["Quantity"],
+                            Price = (decimal)reader["Price"],
+                            SupplierID = (int)reader["SupplierID"],
+                            SupplierName = reader["SupplierName"]?.ToString(),
+                            MinStockLevel = (int)reader["MinStockLevel"],
+                            IsActive = (bool)reader["IsActive"],
+                            CreatedDate = (DateTime)reader["CreatedDate"]
+                        });
+                    }
+                }
+            }
+
+            return products;
+        }
+
+        public Product GetProductById(int productId)
+        {
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = @"
+                    SELECT p.*, s.SupplierName 
+                    FROM Products p 
+                    LEFT JOIN Suppliers s ON p.SupplierID = s.SupplierID 
+                    WHERE p.ProductID = @ProductId";
+
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@ProductId", productId);
+
+                    using (var reader = command.ExecuteReader())
+                    {
+                        if (reader.Read())
+                        {
+                            return new Product
+                            {
+                                ProductID = (int)reader["ProductID"],
+                                Name = reader["Name"].ToString(),
+                                Description = reader["Description"]?.ToString(),
+                                Quantity = (int)reader["Quantity"],
+                                Price = (decimal)reader["Price"],
+                                SupplierID = (int)reader["SupplierID"],
+                                SupplierName = reader["SupplierName"]?.ToString(),
+                                MinStockLevel = (int)reader["MinStockLevel"],
+                                IsActive = (bool)reader["IsActive"],
+                                CreatedDate = (DateTime)reader["CreatedDate"]
+                            };
+                        }
+                    }
+                }
+            }
+
+            return null;
+        }
+
+        public int AddProduct(Product product)
+        {
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = @"
+                    INSERT INTO Products (Name, Description, Quantity, Price, SupplierID, MinStockLevel)
+                    OUTPUT INSERTED.ProductID
+                    VALUES (@Name, @Description, @Quantity, @Price, @SupplierID, @MinStockLevel)";
+
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@Name", product.Name);
+                    command.Parameters.AddWithValue("@Description", product.Description ?? (object)DBNull.Value);
+                    command.Parameters.AddWithValue("@Quantity", product.Quantity);
+                    command.Parameters.AddWithValue("@Price", product.Price);
+                    command.Parameters.AddWithValue("@SupplierID", product.SupplierID);
+                    command.Parameters.AddWithValue("@MinStockLevel", product.MinStockLevel);
+
+                    return (int)command.ExecuteScalar();
+                }
+            }
+        }
+
+        public bool UpdateProduct(Product product)
+        {
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = @"
+                    UPDATE Products 
+                    SET Name = @Name, Description = @Description, Price = @Price, 
+                        SupplierID = @SupplierID, MinStockLevel = @MinStockLevel
+                    WHERE ProductID = @ProductID";
+
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@ProductID", product.ProductID);
+                    command.Parameters.AddWithValue("@Name", product.Name);
+                    command.Parameters.AddWithValue("@Description", product.Description ?? (object)DBNull.Value);
+                    command.Parameters.AddWithValue("@Price", product.Price);
+                    command.Parameters.AddWithValue("@SupplierID", product.SupplierID);
+                    command.Parameters.AddWithValue("@MinStockLevel", product.MinStockLevel);
+
+                    return command.ExecuteNonQuery() > 0;
+                }
+            }
+        }
+
+        public bool AddStockTransaction(StockTransaction transaction)
+        {
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+
+                using (var sqlTransaction = connection.BeginTransaction())
+                {
+                    try
+                    {
+                        string updateQuery = transaction.TransactionType == "IN"
+                            ? "UPDATE Products SET Quantity = Quantity + @Quantity WHERE ProductID = @ProductID"
+                            : "UPDATE Products SET Quantity = Quantity - @Quantity WHERE ProductID = @ProductID";
+
+                        using (var updateCommand = new SqlCommand(updateQuery, connection, sqlTransaction))
+                        {
+                            updateCommand.Parameters.AddWithValue("@Quantity", transaction.Quantity);
+                            updateCommand.Parameters.AddWithValue("@ProductID", transaction.ProductID);
+                            updateCommand.ExecuteNonQuery();
+                        }
+
+                        var insertQuery = @"
+                            INSERT INTO StockTransactions (ProductID, TransactionType, Quantity, Reference, Notes)
+                            VALUES (@ProductID, @TransactionType, @Quantity, @Reference, @Notes)";
+
+                        using (var insertCommand = new SqlCommand(insertQuery, connection, sqlTransaction))
+                        {
+                            insertCommand.Parameters.AddWithValue("@ProductID", transaction.ProductID);
+                            insertCommand.Parameters.AddWithValue("@TransactionType", transaction.TransactionType);
+                            insertCommand.Parameters.AddWithValue("@Quantity", transaction.Quantity);
+                            insertCommand.Parameters.AddWithValue("@Reference", transaction.Reference ?? (object)DBNull.Value);
+                            insertCommand.Parameters.AddWithValue("@Notes", transaction.Notes ?? (object)DBNull.Value);
+                            insertCommand.ExecuteNonQuery();
+                        }
+
+                        sqlTransaction.Commit();
+                        return true;
+                    }
+                    catch
+                    {
+                        sqlTransaction.Rollback();
+                        throw;
+                    }
+                }
+            }
+        }
+
+        public List<StockTransaction> GetStockTransactions(int? productId = null)
+        {
+            var transactions = new List<StockTransaction>();
+
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = @"
+                    SELECT st.*, p.Name as ProductName
+                    FROM StockTransactions st
+                    INNER JOIN Products p ON st.ProductID = p.ProductID
+                    WHERE (@ProductId IS NULL OR st.ProductID = @ProductId)
+                    ORDER BY st.TransactionDate DESC";
+
+                using (var command = new SqlCommand(query, connection))
+                {
+                    command.Parameters.AddWithValue("@ProductId", productId ?? (object)DBNull.Value);
+
+                    using (var reader = command.ExecuteReader())
+                    {
+                        while (reader.Read())
+                        {
+                            transactions.Add(new StockTransaction
+                            {
+                                TransactionID = (int)reader["TransactionID"],
+                                ProductID = (int)reader["ProductID"],
+                                ProductName = reader["ProductName"].ToString(),
+                                TransactionType = reader["TransactionType"].ToString(),
+                                Quantity = (int)reader["Quantity"],
+                                TransactionDate = (DateTime)reader["TransactionDate"],
+                                Reference = reader["Reference"]?.ToString(),
+                                Notes = reader["Notes"]?.ToString()
+                            });
+                        }
+                    }
+                }
+            }
+
+            return transactions;
+        }
+
+        public List<Supplier> GetAllSuppliers()
+        {
+            var suppliers = new List<Supplier>();
+
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = "SELECT * FROM Suppliers ORDER BY SupplierName";
+
+                using (var command = new SqlCommand(query, connection))
+                using (var reader = command.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        suppliers.Add(new Supplier
+                        {
+                            SupplierID = (int)reader["SupplierID"],
+                            SupplierName = reader["SupplierName"].ToString(),
+                            ContactName = reader["ContactName"]?.ToString(),
+                            Phone = reader["Phone"]?.ToString(),
+                            Email = reader["Email"]?.ToString(),
+                            Address = reader["Address"]?.ToString()
+                        });
+                    }
+                }
+            }
+
+            return suppliers;
+        }
+
+        public List<InventoryAlert> GetLowStockAlerts()
+        {
+            var alerts = new List<InventoryAlert>();
+
+            using (var connection = GetConnection())
+            {
+                connection.Open();
+                var query = @"
+                    SELECT ProductID, Name as ProductName, Quantity, MinStockLevel
+                    FROM Products 
+                    WHERE IsActive = 1 AND Quantity <= MinStockLevel
+                    ORDER BY Quantity ASC";
+
+                using (var command = new SqlCommand(query, connection))
+                using (var reader = command.ExecuteReader())
+                {
+                    while (reader.Read())
+                    {
+                        var quantity = (int)reader["Quantity"];
+                        var minStockLevel = (int)reader["MinStockLevel"];
+                        var alertType = quantity == 0 ? "OutOfStock" : "LowStock";
+                        var message = quantity == 0
+                            ? $"{reader["ProductName"]} is out of stock!"
+                            : $"{reader["ProductName"]} is running low. Current: {quantity}, Minimum: {minStockLevel}";
+
+                        alerts.Add(new InventoryAlert
+                        {
+                            ProductID = (int)reader["ProductID"],
+                            ProductName = reader["ProductName"].ToString(),
+                            CurrentQuantity = quantity,
+                            MinStockLevel = minStockLevel,
+                            AlertType = alertType,
+                            Message = message
+                        });
+                    }
+                }
+            }
+
+            return alerts;
+        }
+    }
+}

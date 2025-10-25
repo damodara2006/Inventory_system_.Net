@@ -1,0 +1,28 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace Inventory_system
+{
+    public partial class StockTransactionForm : Form
+    {
+        private readonly InventoryService _service;
+        private readonly int _productId;
+        private readonly string _type;
+
+        public StockTransactionForm(InventoryService service, int productId, string productName, string type)
+        {
+            _service = service;
+            _productId = productId;
+            _type = type;
+            InitializeComponent(productName);
+        }
+
+        private void InitializeComponent(string productName)
+        {
+            this.Text = _type == "IN" ? $"Receive Stock - {productName}" : $"Sell Product - {productName}";
+            this.StartPosition = FormStartPosition.CenterParent;
+            this.Width = 400;
+            this.Height = 200;
+        }
+    }
+}

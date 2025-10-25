@@ -1,0 +1,16 @@
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory_system.Form1.resources
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.csproj.GenerateResource.cache
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.GeneratedMSBuildEditorConfig.editorconfig
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.AssemblyInfoInputs.cache
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.AssemblyInfo.cs
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.csproj.CoreCompileInputs.cache
+D:\C#\Inventory system\Inventory system\bin\Debug\net9.0-windows\Inventory system.exe
+D:\C#\Inventory system\Inventory system\bin\Debug\net9.0-windows\Inventory system.deps.json
+D:\C#\Inventory system\Inventory system\bin\Debug\net9.0-windows\Inventory system.runtimeconfig.json
+D:\C#\Inventory system\Inventory system\bin\Debug\net9.0-windows\Inventory system.dll
+D:\C#\Inventory system\Inventory system\bin\Debug\net9.0-windows\Inventory system.pdb
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.dll
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\refint\Inventory system.dll
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.pdb
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\Inventory system.genruntimeconfig.cache
+D:\C#\Inventory system\Inventory system\obj\Debug\net9.0-windows\ref\Inventory system.dll

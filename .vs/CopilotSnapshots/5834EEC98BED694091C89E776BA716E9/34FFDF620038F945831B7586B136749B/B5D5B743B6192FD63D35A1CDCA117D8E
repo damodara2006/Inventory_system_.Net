@@ -1,0 +1,32 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace Inventory_system
+{
+    public partial class AddProductForm : Form
+    {
+        private readonly InventoryService _service;
+
+        public AddProductForm(InventoryService service)
+        {
+            _service = service;
+            InitializeComponent();
+        }
+
+        private void InitializeComponent()
+        {
+            this.Text = "Add Product";
+            this.StartPosition = FormStartPosition.CenterParent;
+            this.Width = 400;
+            this.Height = 200;
+
+            var btnOk = new Button { Text = "OK", DialogResult = DialogResult.OK, Left = 200, Top = 120, Width = 80 };
+            var btnCancel = new Button { Text = "Cancel", DialogResult = DialogResult.Cancel, Left = 290, Top = 120, Width = 80 };
+            this.Controls.Add(btnOk);
+            this.Controls.Add(btnCancel);
+
+            this.AcceptButton = btnOk;
+            this.CancelButton = btnCancel;
+        }
+    }
+}

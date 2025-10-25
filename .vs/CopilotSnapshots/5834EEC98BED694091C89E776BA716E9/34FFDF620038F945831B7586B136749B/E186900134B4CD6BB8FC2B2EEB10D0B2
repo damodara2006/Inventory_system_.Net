@@ -1,0 +1,23 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace Inventory_system
+{
+    public partial class SuppliersForm : Form
+    {
+        private readonly InventoryService _service;
+        public SuppliersForm(InventoryService service)
+        {
+            _service = service;
+            InitializeComponent();
+        }
+
+        private void InitializeComponent()
+        {
+            this.Text = "Suppliers";
+            this.StartPosition = FormStartPosition.CenterParent;
+            this.Width = 500;
+            this.Height = 400;
+        }
+    }
+}

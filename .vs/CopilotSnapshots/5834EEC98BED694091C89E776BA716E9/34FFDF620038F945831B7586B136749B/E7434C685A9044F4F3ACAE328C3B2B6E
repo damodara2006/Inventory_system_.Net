@@ -1,0 +1,26 @@
+﻿using System;
+using System.Windows.Forms;
+
+namespace Inventory_system
+{
+    public partial class EditProductForm : Form
+    {
+        private readonly InventoryService _service;
+        private readonly int _productId;
+
+        public EditProductForm(InventoryService service, int productId)
+        {
+            _service = service;
+            _productId = productId;
+            InitializeComponent();
+        }
+
+        private void InitializeComponent()
+        {
+            this.Text = "Edit Product";
+            this.StartPosition = FormStartPosition.CenterParent;
+            this.Width = 400;
+            this.Height = 200;
+        }
+    }
+}

@@ -1,0 +1,277 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\C#\\Inventory system\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\addproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\inventorydbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\inventoryservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\inventoryalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\inventoryalert.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\stocktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\stocktransaction.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\supplier.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\form1.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|D:\\C#\\Inventory system\\inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\editproductform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\stocktransactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\stocktransactionform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\transactionsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\transactionsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\alertsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\alertsform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|d:\\c#\\inventory system\\inventory system\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DEA5E2C6-BA62-4A4D-9DFB-B4C39741F105}|Inventory system\\Inventory system.csproj|solutionrelative:inventory system\\suppliersform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "AlertsForm.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\AlertsForm.cs",
+              "RelativeDocumentMoniker": "Inventory system\\AlertsForm.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\AlertsForm.cs",
+              "RelativeToolTip": "Inventory system\\AlertsForm.cs",
+              "ViewState": "AgIAACIAAAAAAAAAAABRwCUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:34:26.02Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "TransactionsForm.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\TransactionsForm.cs",
+              "RelativeDocumentMoniker": "Inventory system\\TransactionsForm.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\TransactionsForm.cs",
+              "RelativeToolTip": "Inventory system\\TransactionsForm.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAEBVwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:34:20.471Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StockTransactionForm.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\StockTransactionForm.cs",
+              "RelativeDocumentMoniker": "Inventory system\\StockTransactionForm.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\StockTransactionForm.cs",
+              "RelativeToolTip": "Inventory system\\StockTransactionForm.cs",
+              "ViewState": "AgIAAEIAAAAAAAAAAEBVwEYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:34:14.721Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "EditProductForm.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\EditProductForm.cs",
+              "RelativeDocumentMoniker": "Inventory system\\EditProductForm.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\EditProductForm.cs",
+              "RelativeToolTip": "Inventory system\\EditProductForm.cs",
+              "ViewState": "AgIAAHkAAAAAAAAAAEBVwH0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:34:00.062Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AddProductForm.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\AddProductForm.cs",
+              "RelativeDocumentMoniker": "Inventory system\\AddProductForm.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\AddProductForm.cs",
+              "RelativeToolTip": "Inventory system\\AddProductForm.cs",
+              "ViewState": "AgIAACMAAAAAAAAAAAAqwGQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:33:53.047Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Product.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\Product.cs",
+              "RelativeDocumentMoniker": "Inventory system\\Product.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\Product.cs",
+              "RelativeToolTip": "Inventory system\\Product.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAxwBMAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:31:06.652Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "InventoryDbContext.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\InventoryDbContext.cs",
+              "RelativeDocumentMoniker": "Inventory system\\InventoryDbContext.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\InventoryDbContext.cs",
+              "RelativeToolTip": "Inventory system\\InventoryDbContext.cs",
+              "ViewState": "AgIAADgAAAAAAAAAAAAwwEoAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:27:27.867Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "SuppliersForm.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\SuppliersForm.cs",
+              "RelativeDocumentMoniker": "Inventory system\\SuppliersForm.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\SuppliersForm.cs",
+              "RelativeToolTip": "Inventory system\\SuppliersForm.cs",
+              "ViewState": "AgIAAB8AAAAAAAAAAABRwCIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:34:31.846Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\Program.cs",
+              "RelativeDocumentMoniker": "Inventory system\\Program.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\Program.cs",
+              "RelativeToolTip": "Inventory system\\Program.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAEBVwBEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:31:15.321Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "InventoryAlert.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\InventoryAlert.cs",
+              "RelativeDocumentMoniker": "Inventory system\\InventoryAlert.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\InventoryAlert.cs",
+              "RelativeToolTip": "Inventory system\\InventoryAlert.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:26:36.856Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "StockTransaction.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\StockTransaction.cs",
+              "RelativeDocumentMoniker": "Inventory system\\StockTransaction.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\StockTransaction.cs",
+              "RelativeToolTip": "Inventory system\\StockTransaction.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:25:40.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Supplier.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\Supplier.cs",
+              "RelativeDocumentMoniker": "Inventory system\\Supplier.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\Supplier.cs",
+              "RelativeToolTip": "Inventory system\\Supplier.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:25:06.2Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "InventoryService.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\InventoryService.cs",
+              "RelativeDocumentMoniker": "Inventory system\\InventoryService.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\InventoryService.cs",
+              "RelativeToolTip": "Inventory system\\InventoryService.cs",
+              "ViewState": "AgIAADYAAAAAAAAAAAAkwAsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-25T00:18:29.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Form1.Designer.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\Form1.Designer.cs",
+              "RelativeDocumentMoniker": "Inventory system\\Form1.Designer.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\Form1.Designer.cs",
+              "RelativeToolTip": "Inventory system\\Form1.Designer.cs",
+              "ViewState": "AgIAALYAAAAAAAAAAAAAAL4AAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:53:55.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Form1.cs",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\Form1.cs",
+              "RelativeDocumentMoniker": "Inventory system\\Form1.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\Form1.cs",
+              "RelativeToolTip": "Inventory system\\Form1.cs",
+              "ViewState": "AgIAAOUAAAAAAAAAAAAtwPQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-24T23:49:29.434Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\C#\\Inventory system\\Inventory system\\Form1.cs",
+              "RelativeDocumentMoniker": "Inventory system\\Form1.cs",
+              "ToolTip": "D:\\C#\\Inventory system\\Inventory system\\Form1.cs [Design]",
+              "RelativeToolTip": "Inventory system\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003525|",
+              "WhenOpened": "2025-10-24T23:48:35.562Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

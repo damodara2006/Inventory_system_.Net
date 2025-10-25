@@ -1,0 +1,7 @@
+﻿// This file removed duplicate Program entry. If you need a custom Program, update the main Program.cs file.
+// Keeping an empty file to avoid duplicate Main definitions.
+namespace Inventory_system
+{
+    // Intentionally left blank to avoid duplicate Program definitions.
+    internal static class ProgramPlaceholder { }
+}
